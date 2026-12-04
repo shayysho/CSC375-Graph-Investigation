@@ -1,4 +1,3 @@
-```gitignore
 # Build directories
 build/
 cmake-build-debug/
